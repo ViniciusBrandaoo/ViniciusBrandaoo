@@ -68,7 +68,7 @@ const hunter = {
 
 ### 🩸 Ecos de Sangue
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ViniciusBrandaoo&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0a0707&title_color=d8c08a&icon_color=8a0303&text_color=b8ad9d&ring_color=8a0303&custom_title=Ecos%20de%20Sangue" alt="Estatísticas do GitHub"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ViniciusBrandaoo&show_icons=true&hide_border=true&bg_color=0a0707&title_color=d8c08a&icon_color=8a0303&text_color=b8ad9d&ring_color=8a0303&custom_title=Ecos%20de%20Sangue" alt="Estatísticas do GitHub"/>
 <img height="170" src="https://streak-stats.demolab.com/?user=ViniciusBrandaoo&hide_border=true&background=0a0707&ring=8a0303&fire=c21a1a&currStreak=d8c08a&currStreakLabel=d8c08a&sideNums=e9e6df&sideLabels=b8ad9d&dates=6b5f55&stroke=3a2c22" alt="Sequência de contribuições"/>
 
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ViniciusBrandaoo&bg_color=0a0707&color=b8ad9d&line=8a0303&point=d8c08a&area=true&area_color=5c0a12&hide_border=true&custom_title=A%20ca%C3%A7ada%20dia%20a%20dia" alt="Gráfico de atividade"/>
