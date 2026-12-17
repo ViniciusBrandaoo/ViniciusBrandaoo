@@ -1,28 +1,30 @@
-name: Generate Snake Animation
+name: A Besta (snake de contribuições)
 
 on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - uses: Platane/snk@master
+      - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          gif_out_path: dist/github-snake.gif
-          svg_out_path: dist/github-snake.svg
+          outputs: |
+            dist/blood-snake.svg?color_snake=#c21a1a&color_dots=#161b22,#3b0a0e,#5c0a12,#8a0303,#c21a1a
+            dist/github-snake-dark.svg?palette=github-dark
 
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: snake-output
           build_dir: dist
-          commit_message: "Generate snake animation"
+          commit_message: "A Besta se alimentou"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
