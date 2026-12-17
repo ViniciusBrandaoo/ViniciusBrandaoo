@@ -53,7 +53,7 @@ const hunter = {
 | | Projeto | O que é | Estado |
 |:-:|---|---|---|
 | I | **Gestão 360** | Plataforma de gestão que liga Financeiro, RH, Direção e Secretaria em torno das decisões do dia | 🩸 Abatido · em produção |
-| II | **Gestor de Tarefas** | Planejamento de carga escolar | 🩸 Abatido · em produção |
+| II | **Gestor de Tarefas** | Acompanhamento pedagógico: lê notas e conteúdos do EasySchool todo dia, agentes apontam notas não lançadas, tarefas não entregues e risco de reprovação, e monta o Histórico Escolar | 🩸 Abatido · em produção |
 | III | **Preparatório** | Banco de questões | 🕯️ Em caça |
 | IV | **Gestão 360 · Hotel** | Gestão 360 para hotelaria | 🩸 Abatido · em produção |
 | V | **Site de Construtora** | Site institucional | 🕯️ Em caça |
