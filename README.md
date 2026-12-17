@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./assets/sonho-do-cacador.svg" width="100%" alt="Vinicius Brandão — Seek Paleblood to transcend the Hunt."/>
+<img src="./assets/lua-de-sangue.webp" width="100%" alt="Vinicius Brandão — Seek Paleblood to transcend the Hunt."/>
 
 <!-- 🖼️ Quer pôr uma imagem/GIF seu aqui? Troque a linha abaixo pelo link dela:
 <img src="COLE-O-LINK-AQUI" width="100%"/>
