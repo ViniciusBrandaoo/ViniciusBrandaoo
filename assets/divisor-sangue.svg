@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" width="1200" height="80" role="img" aria-label="">
+<style>
+.line{animation:grow 2.2s cubic-bezier(.2,.7,.1,1) both;transform-box:fill-box;transform-origin:50% 50%}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.run{animation:run 3.6s ease-in-out infinite}
+@keyframes run{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(470px);opacity:0}}
+.runl{animation:runl 3.6s ease-in-out infinite}
+@keyframes runl{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(-470px);opacity:0}}
+.core{animation:beat 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.2)}24%{transform:scale(1)}36%{transform:scale(1.1)}}
+.halo{animation:halo 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes halo{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+.rot{animation:rot 18s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rot{to{transform:rotate(360deg)}}
+.drop{animation:drop 2.4s cubic-bezier(.5,0,1,1) infinite}
+@keyframes drop{0%,30%{transform:translateY(0) scaleY(.4);opacity:0}40%{opacity:1;transform:translateY(0) scaleY(1)}100%{transform:translateY(30px);opacity:0}}
+.spk{animation-name:spk;animation-timing-function:ease-out;animation-iteration-count:infinite}
+@keyframes spk{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-26px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#a8864a" stop-opacity="0"/><stop offset=".5" stop-color="#c9a45e"/><stop offset="1" stop-color="#a8864a" stop-opacity="0"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#ff3b1f" stop-opacity=".7"/><stop offset="1" stop-color="#ff3b1f" stop-opacity="0"/></radialGradient>
+<radialGradient id="dot"><stop offset="0" stop-color="#fff3c9"/><stop offset=".4" stop-color="#e9c77a" stop-opacity=".8"/><stop offset="1" stop-color="#e9c77a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect class="line" x="80" y="39.5" width="1040" height="1" fill="url(#l)"/>
+<circle class="run" cx="630" cy="40" r="6" fill="url(#dot)"/>
+<circle class="runl" cx="570" cy="40" r="6" fill="url(#dot)"/>
+<circle class="spk" cx="706" cy="40" r="0.9" fill="#e9c77a" style="animation-duration:3.6s;animation-delay:-1.7s"/><circle class="spk" cx="396" cy="40" r="0.8" fill="#e9c77a" style="animation-duration:4.3s;animation-delay:-0.1s"/><circle class="spk" cx="397" cy="40" r="1.0" fill="#e9c77a" style="animation-duration:3.0s;animation-delay:-0.4s"/><circle class="spk" cx="398" cy="40" r="1.2" fill="#e9c77a" style="animation-duration:3.8s;animation-delay:-1.1s"/><circle class="spk" cx="604" cy="40" r="1.3" fill="#e9c77a" style="animation-duration:2.8s;animation-delay:-1.4s"/><circle class="spk" cx="566" cy="40" r="1.6" fill="#e9c77a" style="animation-duration:2.6s;animation-delay:-3.2s"/><circle class="spk" cx="387" cy="40" r="1.5" fill="#e9c77a" style="animation-duration:2.7s;animation-delay:-0.5s"/><circle class="spk" cx="849" cy="40" r="1.4" fill="#e9c77a" style="animation-duration:4.5s;animation-delay:-0.3s"/><circle class="spk" cx="620" cy="40" r="1.0" fill="#e9c77a" style="animation-duration:2.6s;animation-delay:-3.2s"/><circle class="spk" cx="356" cy="40" r="1.0" fill="#e9c77a" style="animation-duration:4.0s;animation-delay:-3.9s"/><circle class="spk" cx="597" cy="40" r="0.9" fill="#e9c77a" style="animation-duration:4.3s;animation-delay:-3.7s"/><circle class="spk" cx="285" cy="40" r="1.3" fill="#e9c77a" style="animation-duration:3.4s;animation-delay:-0.6s"/><circle class="spk" cx="289" cy="40" r="1.5" fill="#e9c77a" style="animation-duration:2.8s;animation-delay:-2.9s"/><circle class="spk" cx="267" cy="40" r="0.9" fill="#e9c77a" style="animation-duration:3.6s;animation-delay:-0.3s"/>
+<path d="M520 40 L548 32 L576 40 L548 48 Z M624 40 L652 32 L680 40 L652 48 Z" fill="none" stroke="#a8864a"/>
+<path d="M496 40 h18 M686 40 h18" stroke="#a8864a"/>
+<circle cx="600" cy="40" r="34" fill="url(#g)" class="halo"/>
+<g class="rot"><path d="M600 14 L604 22 M600 66 L596 58 M574 40 L582 36 M626 40 L618 44 M582 22 L588 28 M618 58 L612 52 M618 22 L612 28 M582 58 L588 52" stroke="#a8864a" stroke-width="1.4" stroke-linecap="round"/></g>
+<path class="core" d="M614 46 L606 54 L594 54 L586 46 L586 34 L594 26 L606 26 L614 34 Z M607.5 40 A7.5 7.5 0 1 0 592.5 40 A7.5 7.5 0 1 0 607.5 40 Z" fill="#9b0505" fill-rule="evenodd"/>
+<path class="drop" d="M600 54 Q595 61 600 64 Q605 61 600 54 Z" fill="#9b0505"/>
+</svg>

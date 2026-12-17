@@ -22,7 +22,7 @@
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0a0707?style=for-the-badge&logo=whatsapp&logoColor=e9e6df&labelColor=0a0707&color=5c0a12)](https://wa.me/5511988226487)
 ![Caçadas](https://komarev.com/ghpvc/?username=ViniciusBrandaoo&color=5c0a12&style=for-the-badge&label=CA%C3%87ADORES+QUE+PASSARAM&labelColor=0a0707)
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divisor-sangue.svg" width="100%" alt=""/>
 
 </div>
 
@@ -45,9 +45,9 @@ const hunter = {
 <div align="center">
 <img src="./assets/diario-do-cacador.svg" width="88%" alt="Diário do Caçador: Vinicius Brandão, desenvolvedor e fundador da Tarantum Labs"/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divisor-sangue.svg" width="100%" alt=""/>
 
-<img src="./assets/prey.svg" width="100%" alt="Prey Slaughtered — projetos entregues"/>
+<img src="./assets/prey-abatido.svg" width="100%" alt="Prey Slaughtered — projetos entregues"/>
 </div>
 
 | | Projeto | O que é | Estado |
@@ -60,11 +60,11 @@ const hunter = {
 | VI | **[A Oitava Forma](https://viniciusbrandaoo.github.io/)** | Interface 3D em tempo real da Tarantum Labs | 🩸 Abatido · em produção |
 
 <div align="center">
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divisor-sangue.svg" width="100%" alt=""/>
 
 <img src="./assets/arsenal-do-cacador.svg" width="100%" alt="Arsenal do Caçador: TypeScript, JavaScript, Java, Python, HTML, CSS, Node.js, Next.js, React, Fastify, Three.js, GSAP, PostgreSQL, Vitest, Git, GitHub, Railway, npm"/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divisor-sangue.svg" width="100%" alt=""/>
 
 ### 🩸 Ecos de Sangue
 
