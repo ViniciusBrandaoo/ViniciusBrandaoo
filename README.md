@@ -50,7 +50,7 @@ const hunter = {
 <img src="./assets/prey-pb.webp" width="70%" alt="Prey Slaughtered — projetos entregues"/>
 </div>
 
-> **Gestão 360 + Gestor de Tarefas** se completam: um cuida da escola por dentro (administrativo), o outro cuida do aluno (pedagógico). São softwares feitos sob medida, moldados para outras escolas conforme a necessidade de cada uma, e escaláveis. Juntos, trocaram trabalho manual e desgastante da equipe por automação.
+> **Gestão 360 + Gestor de Tarefas** se completam: um cuida da escola por dentro (administrativo), o outro cuida do aluno (pedagógico). Foram feitos sob medida para o **Colégio Leibniz** (4ª melhor escola de Mato Grosso e 1ª de Rondonópolis), que os usa no dia a dia, e se moldam a outras escolas conforme a necessidade de cada uma, com escala para crescer junto. Juntos, trocaram trabalho manual e desgastante da equipe por automação.
 
 | | Projeto | O que é | Estado |
 |:-:|---|---|---|
