@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Diário do Caçador: Sou Vinicius Brandão, caçador de bugs e fundador da Tarantum Labs. Minhas armas: TypeScript, Node.js, PostgreSQL, Next.js e Three.js. Caço em São Paulo, onde a noite nunca termina. Cada fio, uma decisão. Cada sistema, uma presa abatida. A caçada continua. Aceito novos contratos.">
+<style>
+.pen{animation:write 14s linear infinite;transform-box:fill-box;transform-origin:0 50%;transform:scaleX(0)}
+@keyframes write{0%{transform:scaleX(0)}8%,86%{transform:scaleX(1)}94%,100%{transform:scaleX(1);opacity:0}}
+.ln{animation:fadeout 14s linear infinite} @keyframes fadeout{0%,86%{opacity:1}94%,100%{opacity:0}}
+.seal{animation:seal 14s cubic-bezier(.3,1.6,.5,1) infinite;transform-box:fill-box;transform-origin:center;opacity:0}
+@keyframes seal{0%,44%{opacity:0;transform:scale(2.2) rotate(-20deg)}50%,86%{opacity:1;transform:scale(1) rotate(-8deg)}94%,100%{opacity:0}}
+.candle{animation:flick 2.2s ease-in-out infinite alternate} @keyframes flick{0%{opacity:.35}30%{opacity:.6}55%{opacity:.4}100%{opacity:.7}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pen{transform:none}.seal{opacity:1}}
+</style>
+<defs>
+<radialGradient id="p" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#231a15"/><stop offset=".7" stop-color="#140f0d"/><stop offset="1" stop-color="#0a0707"/></radialGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2b45a" stop-opacity=".22"/><stop offset="1" stop-color="#f2b45a" stop-opacity="0"/></radialGradient>
+<radialGradient id="wax" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#b3161c"/><stop offset="1" stop-color="#4a0508"/></radialGradient>
+</defs>
+<rect x="10" y="10" width="980" height="400" rx="3" fill="url(#p)"/>
+<ellipse class="candle" cx="140" cy="90" rx="260" ry="160" fill="url(#glow)"/>
+<rect x="26" y="26" width="948" height="368" fill="none" stroke="#a8864a" stroke-opacity=".7"/>
+<rect x="34" y="34" width="932" height="352" fill="none" stroke="#a8864a" stroke-opacity=".35"/>
+<path transform="translate(26 26) scale(1 1)" d="M0 40 L0 0 L40 0 M8 40 L8 8 L40 8 M0 0 Q22 22 14 34 M0 0 Q22 22 34 14" fill="none" stroke="#a8864a" stroke-width="1.2"/><path transform="translate(974 26) scale(-1 1)" d="M0 40 L0 0 L40 0 M8 40 L8 8 L40 8 M0 0 Q22 22 14 34 M0 0 Q22 22 34 14" fill="none" stroke="#a8864a" stroke-width="1.2"/><path transform="translate(26 394) scale(1 -1)" d="M0 40 L0 0 L40 0 M8 40 L8 8 L40 8 M0 0 Q22 22 14 34 M0 0 Q22 22 34 14" fill="none" stroke="#a8864a" stroke-width="1.2"/><path transform="translate(974 394) scale(-1 -1)" d="M0 40 L0 0 L40 0 M8 40 L8 8 L40 8 M0 0 Q22 22 14 34 M0 0 Q22 22 34 14" fill="none" stroke="#a8864a" stroke-width="1.2"/>
+<text x="500" y="84" text-anchor="middle" fill="#d8c08a" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="9">DIÁRIO DO CAÇADOR</text>
+<path d="M380 100 H470 M530 100 H620" stroke="#a8864a" stroke-opacity=".6"/>
+<path d="M505.0 102.1 L502.1 105.0 L497.9 105.0 L495.0 102.1 L495.0 97.9 L497.9 95.0 L502.1 95.0 L505.0 97.9 Z" fill="#8a0303"/>
+<g class="ln" style="animation-delay:0.8s"><clipPath id="c0"><rect class="pen" x="70" y="124" width="820" height="36" style="animation-delay:0.8s"/></clipPath><text clip-path="url(#c0)" x="80" y="150" fill="#c9b8a0" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">Sou Vinicius Brandão, caçador de bugs e fundador da Tarantum Labs.</text></g><g class="ln" style="animation-delay:1.9s"><clipPath id="c1"><rect class="pen" x="70" y="164" width="820" height="36" style="animation-delay:1.9s"/></clipPath><text clip-path="url(#c1)" x="80" y="190" fill="#c9b8a0" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">Minhas armas: TypeScript, Node.js, PostgreSQL, Next.js e Three.js.</text></g><g class="ln" style="animation-delay:3.0s"><clipPath id="c2"><rect class="pen" x="70" y="204" width="820" height="36" style="animation-delay:3.0s"/></clipPath><text clip-path="url(#c2)" x="80" y="230" fill="#c9b8a0" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">Caço em São Paulo, onde a noite nunca termina.</text></g><g class="ln" style="animation-delay:4.1s"><clipPath id="c3"><rect class="pen" x="70" y="244" width="820" height="36" style="animation-delay:4.1s"/></clipPath><text clip-path="url(#c3)" x="80" y="270" fill="#c9b8a0" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">Cada fio, uma decisão. Cada sistema, uma presa abatida.</text></g><g class="ln" style="animation-delay:5.2s"><clipPath id="c4"><rect class="pen" x="70" y="284" width="820" height="36" style="animation-delay:5.2s"/></clipPath><text clip-path="url(#c4)" x="80" y="310" fill="#c9b8a0" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic">A caçada continua. Aceito novos contratos.</text></g>
+<g class="seal">
+  <path d="M846 300 q30 -34 64 -6 q30 18 10 52 q-14 34 -52 28 q-40 -6 -40 -40 q0 -18 18 -34 z" fill="url(#wax)"/>
+  <path d="M892.0 335.8 L883.8 344.0 L872.2 344.0 L864.0 335.8 L864.0 324.2 L872.2 316.0 L883.8 316.0 L892.0 324.2 Z M885 330 A7 7 0 1 0 871 330 A7 7 0 1 0 885 330 Z" fill="#2a0306" fill-rule="evenodd" opacity=".75"/>
+  <path d="M858 352 q-4 14 2 26 q4 -10 4 -22 z" fill="#6b070b"/>
+</g>
+</svg>

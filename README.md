@@ -1,6 +1,6 @@
 <!-- ============================================================
      Vinicius Brandão — GitHub Profile README
-     Bloodborne × 007 × Tarantum Labs
+     Bloodborne × Tarantum Labs
      Arte: assets/*.svg (originais, animadas)
 ============================================================ -->
 
@@ -13,7 +13,7 @@
 -->
 
 <a href="https://viniciusbrandaoo.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=3200&pause=900&color=A31515&center=true&vCenter=true&width=760&height=56&lines=Seek+Paleblood+to+transcend+the+Hunt.;Fundador+da+Tarantum+Labs;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+Next.js;A+noite+da+ca%C3%A7a+come%C3%A7ou.;Licen%C3%A7a+para+codar.+00-7." alt="Seek Paleblood to transcend the Hunt."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=3200&pause=900&color=A31515&center=true&vCenter=true&width=760&height=56&lines=Seek+Paleblood+to+transcend+the+Hunt.;A+noite+da+ca%C3%A7a+come%C3%A7ou.;Fundador+da+Tarantum+Labs;Teme+o+sangue+antigo.;Cada+fio%2C+uma+decis%C3%A3o." alt="Seek Paleblood to transcend the Hunt."/>
 </a>
 
 [![Tarantum Labs](https://img.shields.io/badge/Tarantum_Labs-0a0707?style=for-the-badge&labelColor=0a0707&color=5c0a12)](https://viniciusbrandaoo.github.io/)
@@ -38,12 +38,12 @@ const hunter = {
   arsenal: ["TypeScript", "Node.js", "Fastify", "PostgreSQL", "Next.js", "React", "Three.js"],
   estudando: "Engenharia de Software",
   sonho: "Hunter's Dream", // e um bom deploy numa sexta à noite
-  inspiração: ["Bloodborne", "007"],
+  juramento: "Teme o sangue antigo.",
 } as const;
 ```
 
 <div align="center">
-<img src="./assets/dossie.svg" width="88%" alt="Dossiê 00-7: Vinicius Brandão, Tarantum Labs, licença para codar"/>
+<img src="./assets/diario.svg" width="88%" alt="Diário do Caçador: Vinicius Brandão, caçador de bugs e fundador da Tarantum Labs"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
