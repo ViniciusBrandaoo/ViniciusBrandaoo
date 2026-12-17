@@ -76,6 +76,4 @@ const hunter = {
 
 <img src="./assets/footer.svg" width="100%" alt="Boa caça, caçador. Tarantum Labs."/>
 
-<sub><i>Imagens de Bloodborne © FromSoftware / Sony Interactive Entertainment — usadas como homenagem de fã.</i></sub>
-
 </div>
