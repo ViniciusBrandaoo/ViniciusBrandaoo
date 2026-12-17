@@ -43,7 +43,7 @@ const hunter = {
 ```
 
 <div align="center">
-<img src="./assets/diario.svg" width="88%" alt="Diário do Caçador: Vinicius Brandão, caçador de bugs e fundador da Tarantum Labs"/>
+<img src="./assets/diario.svg" width="88%" alt="Diário do Caçador: Vinicius Brandão, desenvolvedor e fundador da Tarantum Labs"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
