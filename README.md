@@ -35,7 +35,7 @@ const hunter = {
   nome: "Vinicius Brandão",
   ofício: "Desenvolvedor · fundador da Tarantum Labs",
   base: "São Paulo, Brasil",
-  arsenal: ["TypeScript", "Node.js", "Fastify", "PostgreSQL", "Next.js", "React", "Three.js"],
+  arsenal: ["TypeScript", "Java", "Node.js", "Next.js", "React", "PostgreSQL", "Three.js"],
   estudando: "Engenharia de Software",
   sonho: "Hunter's Dream", // e um bom deploy numa sexta à noite
   juramento: "Teme o sangue antigo.",
@@ -62,19 +62,20 @@ const hunter = {
 <div align="center">
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<img src="./assets/arsenal-do-cacador.svg" width="100%" alt="Arsenal do Caçador: TypeScript, Node.js, Next.js, React, Three.js, PostgreSQL, Fastify, Python, Vitest, Git"/>
+<img src="./assets/arsenal-do-cacador.svg" width="100%" alt="Arsenal do Caçador: TypeScript, JavaScript, Java, Python, HTML, CSS, Node.js, Next.js, React, Fastify, Three.js, GSAP, PostgreSQL, Vitest, Git, GitHub, Railway, npm"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ### 🩸 Ecos de Sangue
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ViniciusBrandaoo&show_icons=true&hide_border=true&bg_color=0a0707&title_color=d8c08a&icon_color=8a0303&text_color=b8ad9d&ring_color=8a0303&custom_title=Ecos%20de%20Sangue" alt="Estatísticas do GitHub"/>
-<img height="170" src="https://streak-stats.demolab.com/?user=ViniciusBrandaoo&hide_border=true&background=0a0707&ring=8a0303&fire=c21a1a&currStreak=d8c08a&currStreakLabel=d8c08a&sideNums=e9e6df&sideLabels=b8ad9d&dates=6b5f55&stroke=3a2c22" alt="Sequência de contribuições"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ViniciusBrandaoo&show_icons=true&hide_border=true&bg_color=0a0707&title_color=d8c08a&icon_color=8a0303&text_color=b8ad9d&ring_color=8a0303&custom_title=Ecos%20de%20Sangue&hide_rank=true&card_width=420" alt="Estatísticas do GitHub"/>
+<img height="170" src="https://streak-stats.demolab.com/?user=ViniciusBrandaoo&hide_border=true&background=0a0707&ring=8a0303&fire=c21a1a&currStreakNum=e9e6df&currStreakLabel=d8c08a&sideNums=e9e6df&sideLabels=b8ad9d&dates=6b5f55&stroke=3a2c22" alt="Sequência de contribuições"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ViniciusBrandaoo&bg_color=0a0707&color=b8ad9d&line=8a0303&point=d8c08a&area=true&area_color=5c0a12&hide_border=true&custom_title=A%20ca%C3%A7ada%20dia%20a%20dia" alt="Gráfico de atividade"/>
 
 <img width="98%" src="https://raw.githubusercontent.com/ViniciusBrandaoo/ViniciusBrandaoo/snake-output/blood-snake.svg" alt="A Besta devorando as contribuições"/>
 
-<img src="./assets/footer.svg" width="100%" alt="Boa caça, caçador."/>
+<img src="./assets/footer.svg" width="100%" alt="Boa caça, caçador. Tarantum Labs."/>
+
+<sub><i>Imagens de Bloodborne © FromSoftware / Sony Interactive Entertainment — usadas como homenagem de fã.</i></sub>
 
 </div>
