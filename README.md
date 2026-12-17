@@ -47,7 +47,7 @@ const hunter = {
 
 <img src="./assets/divisor-sangue.svg" width="100%" alt=""/>
 
-<img src="./assets/prey-slaughtered.webp" width="100%" alt="Prey Slaughtered — projetos entregues"/>
+<img src="./assets/prey.webp" width="70%" alt="Prey Slaughtered — projetos entregues"/>
 </div>
 
 | | Projeto | O que é | Estado |
