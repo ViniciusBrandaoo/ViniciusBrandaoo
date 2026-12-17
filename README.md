@@ -50,10 +50,12 @@ const hunter = {
 <img src="./assets/prey-pb.webp" width="70%" alt="Prey Slaughtered — projetos entregues"/>
 </div>
 
+> **Gestão 360 + Gestor de Tarefas** se completam: um cuida da escola por dentro (administrativo), o outro cuida do aluno (pedagógico). São softwares feitos sob medida, moldados para outras escolas conforme a necessidade de cada uma, e escaláveis. Juntos, trocaram trabalho manual e desgastante da equipe por automação.
+
 | | Projeto | O que é | Estado |
 |:-:|---|---|---|
-| I | **Gestão 360** | Plataforma de gestão que liga Financeiro, RH, Direção e Secretaria em torno das decisões do dia | 🩸 Abatido · em produção |
-| II | **Gestor de Tarefas** | Acompanhamento pedagógico: lê notas e conteúdos do EasySchool todo dia, agentes apontam notas não lançadas, tarefas não entregues e risco de reprovação, e monta o Histórico Escolar | 🩸 Abatido · em produção |
+| I | **Gestão 360** | O lado administrativo da escola num só lugar: folha calculada pelas regras da CLT (hora-aula, DSR, INSS e IRRF), contas, contratos, banco de horas, solicitações e aprovações. Liga Financeiro, RH, Direção, Secretaria e Coordenação, e a Direção abre o dia vendo só o que precisa da decisão dela. O que era planilha e conferência à mão virou rotina automática | 🩸 Abatido · em produção |
+| II | **Gestor de Tarefas** | O lado pedagógico: todo dia lê sozinho as notas, os conteúdos e as matrículas do EasySchool. Três agentes apontam notas não lançadas no prazo, tarefas não entregues e alunos abaixo da média, e já preparam os comunicados às famílias para aprovação. Também monta o Histórico Escolar e os relatórios de atrasos e risco de reprovação. A coordenação parou de caçar pendência turma por turma | 🩸 Abatido · em produção |
 | III | **Preparatório** | Banco de questões | ✧ Em caça |
 | IV | **Gestão 360 · Hotel** | Gestão 360 para hotelaria | 🩸 Abatido · em produção |
 | V | **Site de Construtora** | Site institucional | ✧ Em caça |
