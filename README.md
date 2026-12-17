@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Vinicius Brandão — Seek Paleblood to transcend the Hunt."/>
+<img src="./assets/sonho-do-cacador.svg" width="100%" alt="Vinicius Brandão — Seek Paleblood to transcend the Hunt."/>
 
 <!-- 🖼️ Quer pôr uma imagem/GIF seu aqui? Troque a linha abaixo pelo link dela:
 <img src="COLE-O-LINK-AQUI" width="100%"/>
@@ -43,7 +43,7 @@ const hunter = {
 ```
 
 <div align="center">
-<img src="./assets/diario.svg" width="88%" alt="Diário do Caçador: Vinicius Brandão, desenvolvedor e fundador da Tarantum Labs"/>
+<img src="./assets/diario-do-cacador.svg" width="88%" alt="Diário do Caçador: Vinicius Brandão, desenvolvedor e fundador da Tarantum Labs"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -62,9 +62,7 @@ const hunter = {
 <div align="center">
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### ⚔️ Oficina do Caçador
-
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nextjs,react,threejs,postgres,python,git,github,vscode&perline=10&theme=dark" alt="TypeScript, Node.js, Next.js, React, Three.js, PostgreSQL, Python, Git, GitHub, VS Code"/>
+<img src="./assets/arsenal-do-cacador.svg" width="100%" alt="Arsenal do Caçador: TypeScript, Node.js, Next.js, React, Three.js, PostgreSQL, Fastify, Python, Vitest, Git"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
